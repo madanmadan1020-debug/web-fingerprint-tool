@@ -1,0 +1,4 @@
+server.key
+__pycache__/
+scan_report.txt
+server_logs.txt
